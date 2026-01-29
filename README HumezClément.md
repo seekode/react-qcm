@@ -202,7 +202,7 @@ Pour créer un lien de navigation sans rechargement de page, on utilise :
 ### Question 20 - Fragments
 Quelle syntaxe permet d'encapsuler plusieurs éléments sans ajouter de nœud DOM supplémentaire ?
 
-- [x] A) `<div>...</div>`  
+- [ ] A) `<div>...</div>`  
 - [ ] B) `<span>...</span>`  
-- [ ] C) `<>...</>` ou `<Fragment>...</Fragment>`  
+- [x] C) `<>...</>` ou `<Fragment>...</Fragment>`  
 - [ ] D) `<wrapper>...</wrapper>`
